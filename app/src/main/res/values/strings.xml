@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">gamearcade</string>
+    <string name="disks_label">disk\n</string>
+    <string name="reset_button">reset\n\n</string>
+    <string name="moves_text">Moves</string>
+    <string name="main_menu_title">Algorithm Arcade</string>
+    <string name="nqueens_game_title">N-Queens</string>
+    <string name="toh_game_title">Tower Of Hanoi</string>
+    <string name="app_namee">N-Queens Solver</string>
+
+    <string name="not_enough_queens">Not enough queens or conflicts present.</string>
+    <string name="valid_solution">✅ VALID N-QUEENS SOLUTION!</string>
+    <string name="invalid_solution">❌ INVALID SOLUTION. Conflicts detected.</string>
+
+    <string name="no_solutions">No solutions found for this board size (N &lt; 4).</string>
+    <string name="auto_solved">Displaying first solved solution.</string>
+
+    <string name="solution_count">Solution %1$d / %2$d</string>
+    <string name="check_solution_button">Check Solution</string>
+    <string name="solve_button">Solve</string>
+    <string name="prev_button">&lt; Prev</string>
+    <string name="app__name">Rat in a Maze</string>
+    <string name="new_game">new_game</string>
+    <string name="next_button">Next &gt;</string>
+    <string name="rim_game_title">Rat in a maze</string>
+</resources>

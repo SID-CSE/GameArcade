@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <!-- These are just example colors. Feel free to change them! -->
+    <color name="maze_wall">#FF3700B3</color> <!-- A dark purple -->
+    <color name="maze_path">#FFFFFFFF</color> <!-- White -->
+    <color name="rat_color">#FF8B4513</color>   <!-- A brown color -->
+    <color name="exit_color">#FFFFD700</color>  <!-- A gold/yellow color -->
+    <color name="maze_visited_path">#FFDDDDDD</color> <!-- A light gray for the visited trail -->
+</resources>
