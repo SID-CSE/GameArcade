@@ -1,6 +1,6 @@
 # Game Arcade 🎮
 
-Welcome to **Game Arcade**, a comprehensive Android application featuring a collection of classic logic puzzles and strategic games, integrated with a domain-specific AI chat assistant. This project was developed as part of the Mobile Application Development course (CSE2505 & CSE2506).
+Welcome to **Game Arcade**, a comprehensive Android application featuring a collection of classic logic puzzles and strategic games, integrated with a domain-specific AI chat assistant. This project was developed as part of the Mobile Application Development.
 
 ## 🚀 Features
 
@@ -86,4 +86,4 @@ com.example.gamearcade
 ```
 
 ---
-*Developed by Siddharth - 5th SEM Mini Project*
+*Developed by Siddharth*
