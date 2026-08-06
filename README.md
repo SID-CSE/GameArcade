@@ -86,4 +86,3 @@ com.example.gamearcade
 ```
 
 ---
-*Developed by Siddharth*
